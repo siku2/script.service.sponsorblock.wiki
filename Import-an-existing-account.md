@@ -1,4 +1,4 @@
-If you're already using SponsorBlock you might want to import your account.
+If you're already using SponsorBlock you should import your account.
 To do this you need to find your user id and set it in the Add-on settings.
 Refer to the [Finding your user id](#finding-your-user-id) section to find out how to get your id.
 
